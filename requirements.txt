@@ -1,7 +1,7 @@
 streamlit>=1.32
-streamlit-webrtc>=0.47           # live webcam inside the Streamlit app
-av                               # video frames for streamlit-webrtc
-opencv-python>=4.8,<5            # 4.x ships the Haar cascades; non-headless so live_webcam.py can open a window
+streamlit-webrtc>=0.47
+av
+opencv-python-headless>=4.8,<5
 numpy
 pandas
-imageio-ffmpeg                   # bundled ffmpeg so the output video plays in the browser
+imageio-ffmpeg
